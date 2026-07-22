@@ -1,7 +1,6 @@
 # productivity-home-screen-launcher
 <div align="center">
 
-<img width="540" height="1200" alt="productivity-home-screen-launcher" src="https://github.com/user-attachments/assets/84230fe9-1907-4f3b-a823-a75cb56492c8" />
 
 <br />
 
